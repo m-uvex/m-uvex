@@ -41,7 +41,7 @@ MMM  M'  "MMMmmmmmmmmm"YmmMMMM""    MP        """"YUMMM,m"       "Mm,
    .  (●)  .   .     ├── Dev / Personal:
  .   *    .  *  .    │   ├── GitHub:     github.com/m-uvex
    ✦    .   +   *    │   ├── Discord:    m_uvex
- .   .  *    .       │   ├── Instagram:  @m.uvex
+ .   .  *    .       │   ├── Instagram:  @m_uvex01
    *    .  ✦  . *    │   └── Reddit:     u/NEMOalien
  .   +    .   .      │
   .    *    o   .    └── Content Creation
