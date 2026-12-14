@@ -1,0 +1,429 @@
+{
+ "key": "f0c19549",
+ "stars": 317,
+ "contributions": 1023,
+ "repos": 15,
+ "followers": 17,
+ "languages": [
+  [
+   "Rust",
+   1580025
+  ],
+  [
+   "QML",
+   1333418
+  ],
+  [
+   "JavaScript",
+   1190632
+  ],
+  [
+   "Python",
+   297203
+  ],
+  [
+   "CSS",
+   240714
+  ],
+  [
+   "C++",
+   236904
+  ],
+  [
+   "HTML",
+   150421
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 41,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 11,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 28,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 19,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 46,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 9,
+  "longest": 20
+ },
+ "pins": [
+  {
+   "name": "loaf-fm",
+   "url": "https://github.com/m-uvex/loaf-fm",
+   "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
+   "fork": false,
+   "stars": 309,
+   "language": "QML",
+   "topics": [
+    "file-manager",
+    "material-design",
+    "qml",
+    "rust",
+    "wayland"
+   ]
+  },
+  {
+   "name": "Phone-Launcher",
+   "url": "https://github.com/m-uvex/Phone-Launcher",
+   "text": "A Linux client for streaming individual Android apps to your desktop on virtual displays using scrcpy and ADB.",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "opencode-topics",
+   "url": "https://github.com/m-uvex/opencode-topics",
+   "text": "Smart, tokenless dynamic session re-titling for OpenCode that tracks topic drift and renames sessions.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "BetterAppImages",
+   "url": "https://github.com/m-uvex/BetterAppImages",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "opencode-tabbed",
+   "url": "https://github.com/m-uvex/opencode-tabbed",
+   "text": "Fast, intuitive MRU tab switching for OpenCode, just like Alt+Tab.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Spacefetch",
+   "url": "https://github.com/m-uvex/Spacefetch",
+   "text": "☄️ Fastfetch, but space.",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "m-uvex",
+   "url": "https://github.com/m-uvex/m-uvex",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "OrbitOS",
+   "url": "https://github.com/m-uvex/OrbitOS",
+   "text": "OrbitOS goes brrrr  --  Beginner-friendly feature-full multi-host multi-purpose NixOS configs",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "loaf-fm",
+   "url": "https://github.com/m-uvex/loaf-fm",
+   "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
+   "fork": false,
+   "stars": 309,
+   "language": "QML",
+   "topics": [
+    "file-manager",
+    "material-design",
+    "qml",
+    "rust",
+    "wayland"
+   ]
+  },
+  {
+   "name": "opencode-recap",
+   "url": "https://github.com/m-uvex/opencode-recap",
+   "text": "Away recap for OpenCode: a short where-we-left-off line when you come back to an idle session",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "radial-dial",
+   "url": "https://github.com/m-uvex/radial-dial",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Phone-Launcher",
+   "url": "https://github.com/m-uvex/Phone-Launcher",
+   "text": "A Linux client for streaming individual Android apps to your desktop on virtual displays using scrcpy and ADB.",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Translator",
+   "url": "https://github.com/m-uvex/Translator",
+   "text": "Multi-Language multi-dialect translator",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "horizon",
+   "url": "https://github.com/m-uvex/horizon",
+   "text": "Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against vanilla with 281 differential harnesses. Get it with the Horizon launcher.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "flathub",
+   "url": "https://github.com/m-uvex/flathub",
+   "text": "Issue tracker and new submissions",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "nectarlink",
+   "url": "https://github.com/m-uvex/nectarlink",
+   "text": "Your Android phone and your Windows PC, working as one. Local-first, end-to-end encrypted, no account.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "nixpkgs",
+   "url": "https://github.com/m-uvex/nixpkgs",
+   "text": "Nix Packages collection & NixOS",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "m_hub",
+   "url": "https://github.com/m-uvex/m_hub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "open-design-desktop-linux",
+   "url": "https://github.com/m-uvex/open-design-desktop-linux",
+   "text": "Native Linux desktop launcher and GTK4/Libadwaita updater for Open Design.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "TwinDesk",
+   "url": "https://github.com/m-uvex/TwinDesk",
+   "text": "All your computers and your phone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux and Android. Free and open source. No account, no cloud, and now no shared network needed.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "opencode-topics",
+   "url": "https://github.com/m-uvex/opencode-topics",
+   "text": "Smart, tokenless dynamic session re-titling for OpenCode that tracks topic drift and renames sessions.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "opencode-tabbed",
+   "url": "https://github.com/m-uvex/opencode-tabbed",
+   "text": "Fast, intuitive MRU tab switching for OpenCode, just like Alt+Tab.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "awesome-opencode",
+   "url": "https://github.com/m-uvex/awesome-opencode",
+   "text": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "artcraft-flake",
+   "url": "https://github.com/m-uvex/artcraft-flake",
+   "text": "Nix flake + overlay for even more ArtCraft Crafting Apps",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "opendesign-nix",
+   "url": "https://github.com/m-uvex/opendesign-nix",
+   "text": "Installation of OpenDesign on NixOS made easy by wrapping the official Docker image into a flake.",
+   "fork": false,
+   "stars": 0,
+   "language": "Nix",
+   "topics": []
+  },
+  {
+   "name": "BetterAppImages",
+   "url": "https://github.com/m-uvex/BetterAppImages",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hyprland-infinitie-desktop-nixos",
+   "url": "https://github.com/m-uvex/hyprland-infinitie-desktop-nixos",
+   "text": "NixOS/nixpkgs friendly setup for hyprland-infinite-desktop-v2",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Spacefetch",
+   "url": "https://github.com/m-uvex/Spacefetch",
+   "text": "☄️ Fastfetch, but space.",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Kurate",
+   "url": "https://github.com/m-uvex/Kurate",
+   "text": "A Navidrome AI-Powered library sorter and organizer made for low-end servers",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Fiverr-Plateria",
+   "url": "https://github.com/m-uvex/Fiverr-Plateria",
+   "text": "Interactive sweets shop site with 3D treats, smooth UI, and modern design. Built for dessert lovers and eye candy fans alike.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "LowGear",
+   "url": "https://github.com/m-uvex/LowGear",
+   "text": "A fun low-poly relaxing driving game. currently only an experiment but it may grow to be an actual game",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
