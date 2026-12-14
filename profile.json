@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "login": "m-uvex",
+  "seed": "#3DAA6B",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hello! I'm",
+    "name": "m_uvex",
+    "subtitle": "I build Linux apps and websites",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "date_range",
+        "label": "16 Years"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
+      },
+      {
+        "icon": "school",
+        "label": "Studying Electrical Engineering"
+      },
+      {
+        "icon": "sports_esports",
+        "label": "Play modded Minecraft"
+      },
+      {
+        "icon": "favorite",
+        "label": "Love to skateboard"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:nixos",
+            "label": "Nix"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:qt",
+            "label": "QML"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Shell"
+          },
+          {
+            "icon": "web",
+            "label": "HTML • CSS • JS"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:intellijidea",
+            "label": "Intellij IDEA"
+          },
+          {
+            "icon": "brand:obsidian",
+            "label": "Obsidian"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:zenbrowser",
+            "label": "Zen browser"
+          },
+          {
+            "icon": "terminal",
+            "label": "Kitty"
+          },
+          {
+            "icon": "brand:modrinth",
+            "label": "Modrinth"
+          },
+          {
+            "icon": "desktop_windows",
+            "label": "Hyprland • DUX"
+          }
+        ]
+      },
+      {
+        "title": "Operating Systems",
+        "items": [
+          {
+            "icon": "planet",
+            "label": "OrbitOS (NixOS)"
+          },
+          {
+            "icon": "brand:cachyos",
+            "label": "CachyOS"
+          },
+          {
+            "icon": "brand:android",
+            "label": "NothingOS"
+          },
+          {
+            "icon": "brand:android",
+            "label": "CrDroid"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "loaf-fm",
+      "OrbitOS",
+      "nectarlink",
+      "horizon"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public projects",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my projects",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/771788352508395551"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/m_uvex01"
+      },
+      {
+        "icon": "brand:signal",
+        "url": "https://signal.me/#eu/7nH4uSmwJU4fJBWTULIV_RyVEsRUM7C3G4e3cNQsQXTJjhuapSpC9Khqkal3c96T"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:hi@m_uvex.dev"
+      },
+      {
+        "icon": "brand:reddit",
+        "url": "https://reddit.com/u/NEMOalien"
+      },
+      {
+        "icon": "web",
+        "url": "https://muvex.dev"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://m_uvex.dev",
+        "style": "filled"
+      },
+      {
+        "icon": "brand:kotlin",
+        "label": "BLOK. WebDev Studio",
+        "url": "https://blok.muvex.dev",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
