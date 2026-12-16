@@ -1,6 +1,6 @@
 {
- "key": "4e21241e",
- "stars": 318,
+ "key": "a3170133",
+ "stars": 317,
  "contributions": 1025,
  "repos": 15,
  "followers": 17,
@@ -11,7 +11,7 @@
   ],
   [
    "QML",
-   1333418
+   1333344
   ],
   [
    "JavaScript",
@@ -19,7 +19,7 @@
   ],
   [
    "Python",
-   297203
+   297599
   ],
   [
    "CSS",
@@ -145,7 +145,7 @@
    "url": "https://github.com/m-uvex/loaf-fm",
    "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
    "fork": false,
-   "stars": 310,
+   "stars": 309,
    "language": "QML",
    "topics": [
     "file-manager",
@@ -207,7 +207,7 @@
    "url": "https://github.com/m-uvex/loaf-fm",
    "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
    "fork": false,
-   "stars": 310,
+   "stars": 309,
    "language": "QML",
    "topics": [
     "file-manager",
