@@ -3,27 +3,38 @@
   "login": "m-uvex",
   "seed": "#3DAA6B",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "vibrant",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "socials",
+    "buttons",
+    "divider-wave",
     "about",
     "stack",
+    "divider-ij9l9w",
     "projects",
     "stats",
+    "heatmap",
     "streak",
-    "wave",
-    "buttons"
+    "divider-7r311v",
+    "overview",
+    "contrib"
   ],
-  "hidden": [],
+  "hidden": [
+    "contrib",
+    "overview"
+  ],
   "hero": {
-    "greeting": "Hello! I'm",
+    "greeting": "Yellow! I'm...",
     "name": "m_uvex",
-    "subtitle": "I build Linux apps and websites",
+    "subtitle": "I build apps & websites, and do dumb shit",
     "typing": true,
     "avatarShape": "cookie12",
+    "avatarMotion": "same",
+    "avatarSource": "github",
+    "avatarIcon": "person",
     "chips": [
       {
         "icon": "location_on",
@@ -31,32 +42,59 @@
       },
       {
         "icon": "date_range",
-        "label": "16 Years"
+        "label": "Teenager"
+      },
+      {
+        "icon": "favorite",
+        "label": "FREE PALESTINE"
       }
     ]
   },
   "about": {
     "title": "About me",
-    "items": [
+    "groups": [
       {
-        "icon": "person",
-        "label": "Developer and designer"
+        "title": "",
+        "items": [
+          {
+            "icon": "person",
+            "label": "Developer and designer"
+          },
+          {
+            "icon": "palette",
+            "label": "Into Material Design"
+          }
+        ]
       },
       {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "title": "Hobbies",
+        "items": [
+          {
+            "icon": "code_xml",
+            "label": "Coding (duh)"
+          },
+          {
+            "icon": "skateboarding",
+            "label": "Skateboarding & Grafitti"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "Minecraft & Gaming"
+          }
+        ]
       },
       {
-        "icon": "school",
-        "label": "Studying Electrical Engineering"
-      },
-      {
-        "icon": "sports_esports",
-        "label": "Play modded Minecraft"
-      },
-      {
-        "icon": "favorite",
-        "label": "Love to skateboard"
+        "title": "Acadamics",
+        "items": [
+          {
+            "icon": "school",
+            "label": "Highschool student"
+          },
+          {
+            "icon": "electric_bolt",
+            "label": "Electrical & Electronics Engineering"
+          }
+        ]
       }
     ]
   },
@@ -64,7 +102,7 @@
     "title": "Tech stack",
     "groups": [
       {
-        "title": "Main",
+        "title": "Languages",
         "items": [
           {
             "icon": "brand:rust",
@@ -156,30 +194,60 @@
     "source": "manual",
     "repos": [
       "loaf-fm",
-      "OrbitOS",
+      "expressive-readme",
       "nectarlink",
-      "horizon"
+      "OrbitOS"
     ],
+    "custom": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
     "title": "GitHub activity",
-    "stars": "Stars earned",
-    "contributions": "Contributions this year",
-    "repos": "Public projects",
-    "followers": "Followers",
+    "tiles": [
+      {
+        "kind": "stars",
+        "label": "Stars earned"
+      },
+      {
+        "kind": "contributions",
+        "label": "Contributions this year"
+      },
+      {
+        "kind": "repos",
+        "label": "Public projects"
+      },
+      {
+        "kind": "followers",
+        "label": "Followers"
+      }
+    ],
+    "showCalendar": true,
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my projects",
-    "showLanguages": true
+    "showLanguages": true,
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public projects",
+    "followers": "Followers"
   },
   "streak": {
     "title": "Streak",
+    "tiles": [
+      {
+        "kind": "streak",
+        "label": "Current streak"
+      },
+      {
+        "kind": "longest",
+        "label": "Longest this year"
+      }
+    ],
+    "days": "days",
     "current": "Current streak",
-    "longest": "Longest this year",
-    "days": "days"
+    "longest": "Longest this year"
   },
   "socials": {
     "items": [
@@ -202,15 +270,145 @@
       {
         "icon": "brand:reddit",
         "url": "https://reddit.com/u/NEMOalien"
-      },
-      {
-        "icon": "web",
-        "url": "https://muvex.dev"
       }
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true
+    "card": false
+  },
+  "overview": {
+    "title": "Activity overview",
+    "caption": "Last 30 days",
+    "tiles": [
+      {
+        "kind": "contributions",
+        "label": "Contributions this year"
+      },
+      {
+        "kind": "streak",
+        "label": "Current streak"
+      },
+      {
+        "kind": "longest",
+        "label": "Longest this year"
+      }
+    ],
+    "showStrip": true,
+    "days": 30
+  },
+  "contrib": {
+    "title": "Contribution activity",
+    "caption": "Last 12 months",
+    "months": 12,
+    "values": true
+  },
+  "heatmap": {
+    "title": "Contributions heatmap",
+    "caption": "Last 52 weeks",
+    "weeks": 52,
+    "cell": "square",
+    "legend": true
+  },
+  "dividers": [
+    {
+      "id": "wave",
+      "shape": "wave",
+      "align": "left",
+      "text": "About me",
+      "icon": "person"
+    },
+    {
+      "id": "ij9l9w",
+      "shape": "wave",
+      "align": "left",
+      "text": "Projects & Activity",
+      "icon": "browse_activity"
+    },
+    {
+      "id": "7r311v",
+      "shape": "wave",
+      "align": "center",
+      "text": "",
+      "icon": ""
+    }
+  ],
+  "repostats": {
+    "title": "At a glance",
+    "tiles": [
+      {
+        "kind": "stars",
+        "label": "Stars earned"
+      },
+      {
+        "kind": "forks",
+        "label": "Forks"
+      },
+      {
+        "kind": "issues",
+        "label": "Open issues"
+      },
+      {
+        "kind": "release",
+        "label": "Latest release"
+      }
+    ],
+    "noRelease": "No releases",
+    "passing": "Build passing",
+    "failing": "Build failing",
+    "running": "Build running",
+    "showBuild": true,
+    "showDate": true,
+    "showTopics": true
+  },
+  "features": {
+    "title": "Features",
+    "groups": [
+      {
+        "title": "",
+        "items": []
+      }
+    ]
+  },
+  "install": {
+    "title": "Installation",
+    "caption": "",
+    "lines": []
+  },
+  "build": {
+    "title": "Building from source",
+    "caption": "",
+    "lines": []
+  },
+  "usage": {
+    "title": "Usage",
+    "caption": "",
+    "lines": []
+  },
+  "shortcuts": {
+    "title": "Keyboard shortcuts",
+    "items": []
+  },
+  "architecture": {
+    "title": "Architecture",
+    "tree": ""
+  },
+  "languages": {
+    "title": "Languages"
+  },
+  "contributing": {
+    "title": "Get involved",
+    "cards": []
+  },
+  "license": {
+    "title": "License",
+    "name": "",
+    "text": ""
+  },
+  "screenshots": {
+    "title": "Screenshots",
+    "caption": "",
+    "layout": "carousel",
+    "items": []
   },
   "buttons": {
     "items": [
@@ -233,6 +431,8 @@
         "style": "tonal"
       }
     ],
-    "card": false
-  }
+    "card": true
+  },
+  "kind": "user",
+  "mode": "profile"
 }
