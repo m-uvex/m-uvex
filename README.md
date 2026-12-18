@@ -16,7 +16,7 @@
 
 <a href="https://github.com/m-uvex/loaf-fm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-loaf-fm-dark.svg"><img src="assets/project-loaf-fm-light.svg" width="49%" alt="loaf-fm"></picture></a>&nbsp;<a href="https://github.com/m-uvex/expressive-readme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-expressive-readme-dark.svg"><img src="assets/project-expressive-readme-light.svg" width="49%" alt="expressive-readme"></picture></a>
 
-<a href="https://github.com/m-uvex/nectarlink"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nectarlink-dark.svg"><img src="assets/project-nectarlink-light.svg" width="49%" alt="nectarlink"></picture></a>
+<a href="https://github.com/m-uvex/nectarlink"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nectarlink-dark.svg"><img src="assets/project-nectarlink-light.svg" width="49%" alt="nectarlink"></picture></a>&nbsp;<a href="https://github.com/m-uvex/OrbitOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-orbitos-dark.svg"><img src="assets/project-orbitos-light.svg" width="49%" alt="OrbitOS"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

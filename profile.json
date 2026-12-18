@@ -199,7 +199,20 @@
       "OrbitOS"
     ],
     "custom": [],
-    "overrides": {},
+    "overrides": {
+      "expressive-readme": {
+        "icon": "book_2"
+      },
+      "loaf-fm": {
+        "icon": "folder_zip"
+      },
+      "nectarlink": {
+        "icon": "devices"
+      },
+      "OrbitOS": {
+        "icon": "planet"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
