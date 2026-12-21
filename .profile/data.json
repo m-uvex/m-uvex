@@ -1,13 +1,13 @@
 {
- "key": "6dc6cf09",
+ "key": "574628df",
  "stars": 318,
- "contributions": 1042,
+ "contributions": 1048,
  "repos": 15,
  "followers": 17,
  "languages": [
   [
    "Rust",
-   1722964
+   1724164
   ],
   [
    "JavaScript",
@@ -15,7 +15,7 @@
   ],
   [
    "QML",
-   1408021
+   1409467
   ],
   [
    "Python",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 0,
+    "c": 6,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,6 @@
   ]
  ],
  "series": [
-  0,
   0,
   0,
   0,
@@ -489,10 +492,11 @@
   0,
   3,
   1,
+  6,
   0
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 20
  },
  "pins": [
@@ -572,6 +576,15 @@
     "rust",
     "wayland"
    ]
+  },
+  {
+   "name": "ii-p3drovfx",
+   "url": "https://github.com/m-uvex/ii-p3drovfx",
+   "text": "a material 3 expressive shell for hyprland based on illogical-impulse",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
   },
   {
    "name": "expressive-readme",
