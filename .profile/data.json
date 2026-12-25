@@ -1,7 +1,7 @@
 {
- "key": "7968988",
+ "key": "62a77250",
  "stars": 320,
- "contributions": 1064,
+ "contributions": 1066,
  "repos": 15,
  "followers": 17,
  "languages": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 25,
     "today": true
    },
@@ -509,10 +509,10 @@
   3,
   0,
   4,
-  0
+  2
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 20
  },
  "pins": [
@@ -823,5 +823,34 @@
    "language": null,
    "topics": []
   }
- ]
+ ],
+ "linked": {
+  "orbit-nix/orbitos": {
+   "name": "OrbitOS",
+   "url": "https://github.com/Orbit-Nix/OrbitOS",
+   "text": "OrbitOS goes brrrr  --  Beginner-friendly feature-full multi-host multi-purpose NixOS configs",
+   "fork": false,
+   "stars": 9,
+   "language": "Nix",
+   "topics": []
+  },
+  "orbit-nix/orbit-cli": {
+   "name": "orbit-cli",
+   "url": "https://github.com/Orbit-Nix/orbit-cli",
+   "text": "NixOS CLI tool to make rebuilding and updating easier & TUI OrbitOS builder",
+   "fork": false,
+   "stars": 12,
+   "language": "Rust",
+   "topics": []
+  },
+  "oliver-lebaigue-bright-bench/glyphix": {
+   "name": "glyphix",
+   "url": "https://github.com/oliver-lebaigue-bright-bench/glyphix",
+   "text": "An android app that provides better music visualization for the Glyph Interface of Nothing Phones, and that also lets you feel your music through the haptic vibration motor.",
+   "fork": false,
+   "stars": 10,
+   "language": "Kotlin",
+   "topics": []
+  }
+ }
 }
