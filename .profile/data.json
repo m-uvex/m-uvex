@@ -1,21 +1,21 @@
 {
- "key": "62a77250",
+ "key": "aeb66299",
  "stars": 320,
- "contributions": 1066,
+ "contributions": 1068,
  "repos": 15,
  "followers": 17,
  "languages": [
   [
    "Rust",
-   1924116
+   1937005
   ],
   [
    "JavaScript",
-   1776164
+   1909245
   ],
   [
    "QML",
-   1574130
+   1591235
   ],
   [
    "Python",
@@ -138,13 +138,16 @@
    {
     "c": 2,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 2,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "series": [
-  0,
   0,
   0,
   0,
@@ -509,10 +512,11 @@
   3,
   0,
   4,
+  2,
   2
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 20
  },
  "pins": [
