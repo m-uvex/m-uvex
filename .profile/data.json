@@ -1,17 +1,17 @@
 {
- "key": "4a675dc7",
+ "key": "2bce0c06",
  "stars": 322,
- "contributions": 1120,
+ "contributions": 1131,
  "repos": 15,
- "followers": 17,
+ "followers": 18,
  "languages": [
   [
    "Rust",
-   2322319
+   2455420
   ],
   [
    "QML",
-   2088476
+   2091970
   ],
   [
    "JavaScript",
@@ -99,23 +99,27 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 7,
     "day": 25,
     "today": false
    },
    {
-    "c": 31,
+    "c": 34,
     "day": 26,
     "today": false
    }
   ],
   [
    {
-    "c": 14,
+    "c": 20,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,6 @@
   ]
  ],
  "series": [
-  0,
   0,
   0,
   0,
@@ -487,9 +490,10 @@
   8,
   0,
   5,
-  5,
-  31,
-  14
+  7,
+  34,
+  20,
+  0
  ],
  "streak": {
   "current": 4,
@@ -559,6 +563,20 @@
  ],
  "all": [
   {
+   "name": "expressive-readme",
+   "url": "https://github.com/m-uvex/expressive-readme",
+   "text": "Make your profile or repo stand out with a Material 3 Epressive README.md",
+   "fork": true,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "material-design",
+    "material3",
+    "readme",
+    "readme-generator"
+   ]
+  },
+  {
    "name": "loaf-fm",
    "url": "https://github.com/m-uvex/loaf-fm",
    "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
@@ -581,20 +599,6 @@
    "stars": 0,
    "language": null,
    "topics": []
-  },
-  {
-   "name": "expressive-readme",
-   "url": "https://github.com/m-uvex/expressive-readme",
-   "text": "Make your profile or repo stand out with a Material 3 Epressive README.md",
-   "fork": true,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": [
-    "material-design",
-    "material3",
-    "readme",
-    "readme-generator"
-   ]
   },
   {
    "name": "m-uvex",
