@@ -1,17 +1,17 @@
 {
- "key": "6b9745c6",
- "stars": 324,
- "contributions": 1139,
+ "key": "6e6f32b5",
+ "stars": 337,
+ "contributions": 1155,
  "repos": 15,
- "followers": 18,
+ "followers": 20,
  "languages": [
   [
    "Rust",
-   2499077
+   2537743
   ],
   [
    "QML",
-   2129750
+   2156355
   ],
   [
    "JavaScript",
@@ -19,11 +19,11 @@
   ],
   [
    "Python",
-   348579
+   354383
   ],
   [
    "C++",
-   279805
+   320636
   ],
   [
    "CSS",
@@ -37,7 +37,7 @@
  "days": [
   [
    {
-    "c": 1,
+    "c": 4,
     "day": 13,
     "today": false
    },
@@ -47,7 +47,7 @@
     "today": false
    },
    {
-    "c": 15,
+    "c": 17,
     "day": 15,
     "today": false
    },
@@ -121,22 +121,25 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 6,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 9,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "series": [
-  0,
   0,
   0,
   0,
@@ -484,9 +487,9 @@
   19,
   2,
   1,
-  1,
+  4,
   46,
-  15,
+  17,
   0,
   0,
   3,
@@ -500,20 +503,21 @@
   34,
   24,
   0,
-  4,
+  6,
+  9,
   0
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 20
  },
  "pins": [
   {
-   "name": "loaf-fm",
-   "url": "https://github.com/m-uvex/loaf-fm",
+   "name": "loaf",
+   "url": "https://github.com/m-uvex/loaf",
    "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
    "fork": false,
-   "stars": 316,
+   "stars": 329,
    "language": "QML",
    "topics": [
     "file-manager",
@@ -571,11 +575,11 @@
  ],
  "all": [
   {
-   "name": "loaf-fm",
-   "url": "https://github.com/m-uvex/loaf-fm",
+   "name": "loaf",
+   "url": "https://github.com/m-uvex/loaf",
    "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
    "fork": false,
-   "stars": 316,
+   "stars": 329,
    "language": "QML",
    "topics": [
     "file-manager",
