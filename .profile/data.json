@@ -1,29 +1,29 @@
 {
- "key": "52b4bd0",
- "stars": 352,
- "contributions": 1174,
- "repos": 15,
+ "key": "5eabff11",
+ "stars": 355,
+ "contributions": 1179,
+ "repos": 16,
  "followers": 21,
  "languages": [
   [
+   "JavaScript",
+   3651720
+  ],
+  [
    "Rust",
-   2620564
+   2749791
   ],
   [
    "QML",
-   2224333
-  ],
-  [
-   "JavaScript",
-   1932349
+   2249864
   ],
   [
    "Python",
-   361143
+   892830
   ],
   [
    "C++",
-   320751
+   336539
   ],
   [
    "CSS",
@@ -31,7 +31,7 @@
   ],
   [
    "HTML",
-   150503
+   226959
   ]
  ],
  "days": [
@@ -136,15 +136,18 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 8,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 1,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "series": [
-  0,
   0,
   0,
   0,
@@ -509,10 +512,11 @@
   6,
   9,
   13,
-  4
+  8,
+  1
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 20
  },
  "pins": [
@@ -521,8 +525,8 @@
    "url": "https://github.com/m-uvex/loaf",
    "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
    "fork": false,
-   "stars": 343,
-   "language": "QML",
+   "stars": 346,
+   "language": "Rust",
    "topics": [
     "file-manager",
     "material-design",
@@ -583,8 +587,8 @@
    "url": "https://github.com/m-uvex/loaf",
    "text": "A beautiful and fast Rust-based Material 3E file manager for Linux.",
    "fork": false,
-   "stars": 343,
-   "language": "QML",
+   "stars": 346,
+   "language": "Rust",
    "topics": [
     "file-manager",
     "material-design",
@@ -594,12 +598,21 @@
    ]
   },
   {
-   "name": "BetterAppImages",
-   "url": "https://github.com/m-uvex/BetterAppImages",
-   "text": "",
+   "name": "LowGear",
+   "url": "https://github.com/m-uvex/LowGear",
+   "text": "A fun low-poly relaxing driving game. currently only an experiment but it may grow to be an actual game",
    "fork": false,
-   "stars": 3,
-   "language": "Python",
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "nectarlink",
+   "url": "https://github.com/m-uvex/nectarlink",
+   "text": "Your Android phone and your Windows PC, working as one. Local-first, end-to-end encrypted, no account.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
    "topics": []
   },
   {
@@ -607,7 +620,7 @@
    "url": "https://github.com/m-uvex/expressive-readme",
    "text": "Make your profile or repo stand out with a Material 3 Epressive README.md",
    "fork": true,
-   "stars": 4,
+   "stars": 5,
    "language": "JavaScript",
    "topics": [
     "material-design",
@@ -615,6 +628,24 @@
     "readme",
     "readme-generator"
    ]
+  },
+  {
+   "name": "magnus-setup",
+   "url": "https://github.com/m-uvex/magnus-setup",
+   "text": "Temporary bootstrap repo for installing Magnus on Windows",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "BetterAppImages",
+   "url": "https://github.com/m-uvex/BetterAppImages",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "ii-p3drovfx",
@@ -683,15 +714,6 @@
    "name": "flathub",
    "url": "https://github.com/m-uvex/flathub",
    "text": "Issue tracker and new submissions",
-   "fork": true,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "nectarlink",
-   "url": "https://github.com/m-uvex/nectarlink",
-   "text": "Your Android phone and your Windows PC, working as one. Local-first, end-to-end encrypted, no account.",
    "fork": true,
    "stars": 0,
    "language": null,
@@ -809,15 +831,6 @@
    "name": "Fiverr-Plateria",
    "url": "https://github.com/m-uvex/Fiverr-Plateria",
    "text": "Interactive sweets shop site with 3D treats, smooth UI, and modern design. Built for dessert lovers and eye candy fans alike.",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "LowGear",
-   "url": "https://github.com/m-uvex/LowGear",
-   "text": "A fun low-poly relaxing driving game. currently only an experiment but it may grow to be an actual game",
    "fork": false,
    "stars": 0,
    "language": null,
